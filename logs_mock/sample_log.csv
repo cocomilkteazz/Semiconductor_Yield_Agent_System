@@ -1,0 +1,2 @@
+timestamp,equipment_id,batch_no,temp,pressure,input_qty,output_qty
+2026-04-30 22:00:00,WB-04,B20260430-01,62,1.1,1000,925

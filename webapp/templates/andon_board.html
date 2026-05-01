@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Semiconductor Packaging Andon Board</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #1a1a1a; color: white; margin: 0; padding: 20px; }
+        h1 { text-align: center; color: #00ffcc; }
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+        .machine-card {
+            border: 2px solid #333;
+            border-radius: 8px;
+            padding: 15px;
+            background: #262626;
+            text-align: center;
+            transition: transform 0.2s;
+        }
+        .status-normal { border-color: #2ecc71; box-shadow: 0 0 10px #2ecc7133; }
+        .status-warning { border-color: #f1c40f; box-shadow: 0 0 10px #f1c40f33; }
+        .status-error { border-color: #e74c3c; box-shadow: 0 0 10px #e74c3c33; }
+        
+        .yield-text { font-size: 1.5em; font-weight: bold; margin: 10px 0; }
+        .update-time { font-size: 0.8em; color: #888; }
+    </style>
+</head>
+<body>
+    <h1>封装车间实时生产状态 (Andon Board)</h1>
+    <div class="dashboard-grid">
+        <!-- Machine 1 Example -->
+        <div class="machine-card status-normal">
+            <h3>DB-01 (固晶机)</h3>
+            <div class="yield-text">99.2%</div>
+            <div>状态: 运行正常</div>
+            <p class="update-time">更新时间: 2026-04-30 22:15</p>
+        </div>
+        <!-- Machine 2 Example -->
+        <div class="machine-card status-error">
+            <h3>WB-04 (焊线机)</h3>
+            <div class="yield-text" style="color: #e74c3c;">92.5%</div>
+            <div>状态: 压力异常</div>
+            <p class="update-time">更新时间: 2026-04-30 22:18</p>
+        </div>
+    </div>
+</body>
+</html>
